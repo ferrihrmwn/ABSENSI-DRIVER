@@ -1,0 +1,18 @@
+{
+  "name": "Absensi Driver J&T Cargo",
+  "short_name": "Absensi Cargo",
+  "description": "Aplikasi absensi driver J&T Cargo Kediri dengan kamera live, watermark otomatis, dan peta lokasi GPS.",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#064E2C",
+  "theme_color": "#0D8A4E",
+  "icons": [
+    {
+      "src": "assets/hero-truck.jpg",
+      "sizes": "512x512",
+      "type": "image/jpeg",
+      "purpose": "any"
+    }
+  ]
+}
